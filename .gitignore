@@ -1,0 +1,6 @@
+# build output
+bankingsys
+*.exe
+*.o
+# data files the program writes
+*_user_info.txt
